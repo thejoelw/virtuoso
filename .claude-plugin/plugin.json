@@ -1,0 +1,16 @@
+{
+  "name": "virtuoso",
+  "version": "0.1.0",
+  "description": "Notion-driven task orchestrator. Reads tasks from a Notion database, spawns per-task workers, routes new information to the right session, and writes back only Status and Next Step.",
+  "author": {
+    "name": "Joel Walker"
+  },
+  "userConfig": {
+    "database_url": {
+      "type": "string",
+      "title": "Notion task database URL",
+      "description": "URL of the Notion database holding your task tracker. The orchestrator reads tasks from here and writes only Status and Next Step.",
+      "required": true
+    }
+  }
+}
